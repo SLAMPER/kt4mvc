@@ -1,0 +1,18 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<p><a href="/Echo/Get">test GET</a></p>
+
+<p><a href="/Echo/Headers">Headers</a></p>
+
+<p><a href="/Echo/Query?name=mishechka&familia=litvin">test query</a></p>
+
+<form action="/Echo/Post" method="post">
+    <button type="submit">test POST</button>
+</form>
+
+<form action="/Echo/Body" method="post">
+    <input type="text" name="message" value="">
+    <button type="submit">submit</button>
+</form>
